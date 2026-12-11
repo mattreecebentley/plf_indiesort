@@ -486,6 +486,7 @@ namespace plf
 
 #ifdef PLF_INDIESORT_DEFINES
 	#include "plf_tools_undef.h"
+	#undef PLF_INDIESORT_DEFINES
 #endif
 
 
